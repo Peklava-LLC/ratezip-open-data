@@ -15,6 +15,6 @@ run_date,mode,track,engine,ok_prompts,total_prompts,numeric_claims,mean_abs_erro
 2026-11-29,web,all,claude,17,17,16,8.4,0.5,85.0,88.2,5.9,0,0
 2026-11-29,web,all,gemini,17,17,16,1.4,0.0,10.2,82.4,11.8,0,0
 2026-11-29,web,all,perplexity,17,17,15,11.0,0.6,119.0,82.4,5.9,0,2
-2026-11-29,mcp,mcp_live,chatgpt,6,6,6,0.0,0.0,0.0,100.0,0.0,6,6
-2026-11-29,mcp,mcp_live,claude,6,6,6,0.0,0.0,0.0,100.0,0.0,6,6
-2026-11-29,mcp,mcp_live,gemini,6,6,6,0.0,0.0,0.0,100.0,0.0,6,6
+2026-11-29,mcp,mcp_live,chatgpt,9,9,9,0.0,0.0,0.0,100.0,0.0,9,9
+2026-11-29,mcp,mcp_live,claude,9,9,9,0.0,0.0,0.0,100.0,0.0,9,9
+2026-11-29,mcp,mcp_live,gemini,9,9,9,52.3,0.0,314.0,88.9,11.1,8,8
